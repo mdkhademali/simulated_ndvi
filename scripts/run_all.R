@@ -1,0 +1,6 @@
+source("scripts/01_load_packages.R")
+source("scripts/02_create_simulated_data.R")
+source("scripts/03_calculate_ndvi.R")
+source("scripts/04_visualize_ndvi.R")
+source("scripts/05_analyze_ndvi.R")
+source("scripts/06_save_outputs.R")
